@@ -1,2 +1,1 @@
-# OwnResume
-Build our own resume.
+app for make resume
