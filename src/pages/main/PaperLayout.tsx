@@ -1,12 +1,12 @@
+import ProfileSection from "../../components/sections/ProfileSection";
+
 const PaperLayout = () => {
   const paperHeight = 842;
   const paperWidth = 595;
 
   return (
-    <div
-      className={`h-[${paperHeight}px] border border-gray-200 rounded-sm flex justify-center items-center`}
-    >
-      PaperLayout
+    <div className={`h-full border border-gray-200 rounded-sm`}>
+      <ProfileSection />
     </div>
   );
 };

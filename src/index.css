@@ -3,6 +3,23 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+
+@theme {
+  --color-dark: #222f3e;
+  --color-dark-variant: #576574;
+  --color-bright: #f5f6fa;
+  --color-blue: #341f97;
+  --color-blue-variant: #5f27cd;
+  --color-lightblue: #2e86de;
+  --color-lightblue-variant: #54a0ff;
+  --color-green: #10ac84;
+  --color-green-variant: #1dd1a1;
+  --color-red: #ee5253;
+  --color-red-variant: #ff6b6b;
+  --color-yellow: #ff9f43;
+  --color-yellow-variant: #feca57;
+}
+
 :root {
   font-family: 'Inter', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   line-height: 1.5;
